@@ -7,7 +7,7 @@ export default function Footer() {
         <span>© 2026 Sodienye Wariso</span>
 
         <a
-          href="https://nanotekai.vercel.app/"
+          href="https://nanotekai.com/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Powered by Nanotek AI"
